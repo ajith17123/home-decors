@@ -1,0 +1,58 @@
+.prod-sec {
+    background-color: #fdfdf5;
+    min-height: 100vh;
+}
+.sec-title {
+    font-weight: 700;
+    color: #4A3728;
+    text-align: center;
+    position: relative;
+    padding-bottom: 15px;
+}
+.pro-card {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+    transition: all 0.4s;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+.pro-card img {
+    width: 100%;
+    height: 160px; 
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+.pro-card:hover {
+    transform: translateY(-10px);
+    border-color: #e0dcc8;
+}
+.pro-card:hover img {
+    transform: scale(1.1);
+}
+.customer-name {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #333;
+    margin-top: 12px;
+    text-transform: capitalize;
+}
+
+
+@media (max-width: 768px) {
+    .pro-card img {
+        height: 120px;
+    }
+    .customer-name {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .prod-sec {
+        padding-top: 30px;
+    }
+    .sec-title {
+        font-size: 1.5rem;
+    }
+}
